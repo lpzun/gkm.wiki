@@ -19,4 +19,4 @@ Assuming you have downloaded [GKM](https://github.com/lpzun/gkm), then
 The GKM downloads on this site are available from [github](https://github.com/lpzun/gkm) under the [MIT license](https://github.com/lpzun/gkm/blob/master/LICENSE).
 
 ## Support or Contact
-Having trouble with Pages? Check out our [documentation](http://lpzun.github.io/gkm/) or [contact support](http://www.ccs.neu.edu/home/lpzun/) and we’ll help you sort it out.
+Having trouble with Pages? Check out our [contact support](http://www.ccs.neu.edu/home/lpzun/) and we’ll help you sort it out.

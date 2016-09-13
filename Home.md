@@ -1,5 +1,5 @@
 ## Introduction
-GKM (A **G**eneralized **K**arp-**M**iller Procedure for well-structured transition system) is a tool that performs a generalized Karp-Miller procedure for well-structured transition systems (WSTS). Do not know what's WSTS? See [here](https://en.wikipedia.org/wiki/Well-structured_transition_system) for more information. 
+GKM (A **G**eneralized **K**arp-**M**iller Procedure for well-structured transition systems) is a tool that performs a generalized Karp-Miller procedure for well-structured transition systems (WSTS). Do not know what's WSTS? See [here](https://en.wikipedia.org/wiki/Well-structured_transition_system) for more information. 
 
 ## Get Started
 
